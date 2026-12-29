@@ -1,0 +1,14 @@
+# Excel temporary lock files
+~$*.xlsx
+~$*.xlsm
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

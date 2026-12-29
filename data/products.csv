@@ -1,0 +1,13 @@
+sku,product_name,category,unit_cost_azn,unit_price_azn
+SKU-101,A4 Copy Paper (5 reams),Paper,21.50,32.00
+SKU-102,A3 Presentation Paper,Paper,14.00,22.50
+SKU-103,Thermal Receipt Rolls (10pk),Paper,8.50,14.00
+SKU-201,Gel Pens Box (12pcs),Stationery,6.20,11.50
+SKU-202,Whiteboard Markers (8pcs),Stationery,5.80,10.50
+SKU-203,Sticky Notes Cube Set,Stationery,4.10,8.00
+SKU-301,Wireless Mouse,Desk Tech,15.00,28.00
+SKU-302,USB-C Hub (6-in-1),Desk Tech,32.00,56.00
+SKU-303,Laptop Stand Aluminum,Desk Tech,24.00,44.00
+SKU-401,Ergonomic Desk Chair,Furniture,165.00,265.00
+SKU-402,Filing Cabinet (3-drawer),Furniture,120.00,195.00
+SKU-403,Monitor Riser Shelf,Furniture,28.00,49.00

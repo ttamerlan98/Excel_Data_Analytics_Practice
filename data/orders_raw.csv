@@ -1,0 +1,123 @@
+order_id,order_date,client_name,sku,region,channel,quantity,discount_pct
+ORD-1001,2026-09-02,Silkway Travel,SKU-403,Baku,Online,1,0.00
+ORD-1002,2026-09-02,Nordic Clinic,SKU-301,Baku,Direct,3,0.00
+ORD-1003,2026-09-04,Baku Legal Group,SKU-201,Baku,Direct,1,0.00
+ORD-1004,2026-09-05,Karabakh Agro,SKU-103, baku  ,Direct,3,0.00
+ORD-1005,2026-09-06,  caspian media ,SKU-101,Ganja,Online,8,0.00
+ORD-1006,2026-09-06,Silkway Travel,SKU-301,Baku,online,8,0.00
+ORD-1007,2026-09-07,APEX ENGINEERING,SKU-301,Sumgait,Online,3,0.10
+ORD-1008,2026-09-09,Nordic Clinic,SKU-101, baku  ,Direct,8,0.00
+ORD-1009,2026-09-09,Silkway Travel,SKU-402,Baku, DIRECT,3,0.15
+ORD-1010,2026-09-10,  verve design ,SKU-401,Baku,Retail,1,0.00
+ORD-1011,2026-09-11,Absheron Build,SKU-301,Ganja,Retail,2,0.10
+ORD-1012,2026-09-14,Baku Legal Group,SKU-202, sumgait  ,direct,3,0.00
+ORD-1013,2026-09-15,Apex Engineering,SKU-203,Baku,Retail,3,0.00
+ORD-1014,2026-09-17,GANJA TEXTILE,SKU-101,  ,Direct,1,0.00
+ORD-1015,2026-09-18,  delta audit ,SKU-102,Ganja,Retail,10,0.00
+ORD-1016,2026-09-19,Verve Design,SKU-203, baku  ,Retail,1,0.00
+ORD-1017,2026-09-19,Nordic Clinic,SKU-202,Baku,Direct,5,0.00
+ORD-1018,2026-09-20,Port Tech Hub,SKU-302,Baku,online,1,0.00
+ORD-1019,2026-09-21,Verve Design,SKU-202,Baku,Online,10,0.05
+ORD-1020,2026-09-21,  absheron build ,SKU-203, baku  ,Online,5,0.05
+ORD-1021,2026-09-21,SUMGAIT PLAST,SKU-103,Sumgait,Online,2,0.00
+ORD-1022,2026-09-22,Karabakh Agro,SKU-101,Baku,Online,2,0.10
+ORD-1022,2026-09-22,Karabakh Agro,SKU-101,Baku,Online,2,0.10
+ORD-1023,2026-09-23,Silkway Travel,SKU-303,Baku,Direct,1,0.05
+ORD-1024,2026-09-23,Sumgait Plast,SKU-103, baku  ,direct,1,0.00
+ORD-1025,2026-09-24,  sumgait plast ,SKU-201,Baku,Retail,1,0.00
+ORD-1026,2026-09-25,Absheron Build,SKU-302,Sumgait,Retail,1,0.10
+ORD-1027,2026-09-25,Baku Legal Group,SKU-303,Baku, DIRECT,2,0.10
+ORD-1028,2026-09-26,PORT TECH HUB,SKU-103, baku  ,Direct,2,0.05
+ORD-1029,2026-09-27,Port Tech Hub,SKU-103,Baku,Direct,2,0.00
+ORD-1030,2026-09-27,  azlogix llc ,SKU-202,Sumgait,direct,8,0.00
+ORD-1031,2026-09-27,Ganja Textile,SKU-102,Ganja,Retail,1,0.00
+ORD-1032,2026-09-28,Araz Dental,SKU-101, sumgait  ,Direct,5,0.00
+ORD-1033,2026-09-28,Delta Audit,SKU-203,Sumgait,Online,3,0.00
+ORD-1034,2026-09-30,Nizami Studio,SKU-203,Baku,Online,2,0.10
+ORD-1035,2026-10-05,  absheron build ,SKU-403,Baku,Direct,2,0.00
+ORD-1036,2026-10-06,Khazar Consulting,SKU-401, ganja  ,direct,2,0.00
+ORD-1037,2026-10-08,Caspian Media,SKU-103,Sumgait,Online,2,0.00
+ORD-1038,2026-10-08,Silkway Travel,SKU-403,Baku,Online,2,0.10
+ORD-1039,2026-10-08,Silkway Travel,SKU-203,Ganja,Direct,2,0.00
+ORD-1040,2026-10-08,  araz dental ,SKU-301, sumgait  ,Online,2,0.05
+ORD-1041,2026-10-09,Port Tech Hub,SKU-403,Ganja,Online,1,0.10
+ORD-1042,2026-10-10,CASPIAN MEDIA,SKU-202,Baku,online,3,0.05
+ORD-1043,2026-10-11,AzLogix LLC,SKU-101,Ganja,Direct,1,0.00
+ORD-1044,2026-10-13,Sumgait Plast,SKU-303, ganja  ,Retail,1,0.00
+ORD-1045,2026-10-13,  karabakh agro ,SKU-102,Ganja, DIRECT,3,0.05
+ORD-1046,2026-10-14,Nordic Clinic,SKU-401,Ganja,Direct,3,0.00
+ORD-1047,2026-10-14,Araz Dental,SKU-202,,Retail,3,0.00
+ORD-1048,2026-10-16,Nordic Clinic,SKU-101, baku  ,retail,1,0.00
+ORD-1049,2026-10-16,NORDIC CLINIC,SKU-101,Baku,Direct,1,0.00
+ORD-1050,2026-10-17,  apex engineering ,SKU-202,Ganja,Online,2,0.10
+ORD-1051,2026-10-18,Araz Dental,SKU-402,Baku,Online,3,0.10
+ORD-1052,2026-10-19,Apex Engineering,SKU-201, sumgait  ,Online,8,0.15
+ORD-1053,2026-10-21,Nordic Clinic,SKU-201,Baku,Direct,5,0.00
+ORD-1054,2026-10-22,Absheron Build,SKU-202,Sumgait,online,2,0.05
+ORD-1055,2026-10-23,  sumgait plast ,SKU-403,Sumgait,Direct,3,0.00
+ORD-1056,2026-10-23,SUMGAIT PLAST,SKU-101, baku  ,Online,2,0.10
+ORD-1057,2026-10-24,Silkway Travel,SKU-102,Sumgait,Direct,2,0.10
+ORD-1058,2026-10-26,Ganja Textile,SKU-201,Sumgait,Online,3,0.00
+ORD-1059,2026-10-27,Khazar Consulting,SKU-102,Baku,Online,5,0.00
+ORD-1060,2026-10-27,  azlogix llc ,SKU-402, baku  ,retail,2,0.00
+ORD-1061,2026-10-28,Araz Dental,SKU-103,Baku,Online,1,0.10
+ORD-1062,2026-10-28,Khazar Consulting,SKU-403,Baku,Online,1,0.00
+ORD-1063,2026-10-28,KARABAKH AGRO,SKU-302,Baku, ONLINE,1,0.00
+ORD-1064,2026-10-28,Araz Dental,SKU-202, ganja  ,Direct,10,0.15
+ORD-1065,2026-10-29,  nizami studio ,SKU-402,Ganja,Online,3,0.10
+ORD-1066,2026-10-30,Silkway Travel,SKU-401,Baku,direct,3,0.00
+ORD-1067,2026-10-30,Silkway Travel,SKU-102,Baku,Direct,2,0.00
+ORD-1068,2026-11-01,Sumgait Plast,SKU-202, baku  ,Online,2,0.00
+ORD-1069,2026-11-03,Sumgait Plast,SKU-101,Sumgait,Direct,2,0.00
+ORD-1070,2026-11-03,  delta audit ,SKU-401,Baku,Online,1,0.00
+ORD-1071,2026-11-04,Verve Design,SKU-301,Baku,Online,5,0.00
+ORD-1072,2026-11-07,AzLogix LLC,SKU-201, baku  ,online,1,0.00
+ORD-1073,2026-11-09,AzLogix LLC,SKU-203,Baku,Online,1,0.00
+ORD-1074,2026-11-09,Araz Dental,SKU-403,Baku,Retail,3,0.05
+ORD-1075,2026-11-11,  baku legal group ,SKU-202,Baku,Direct,3,0.00
+ORD-1076,2026-11-13,Silkway Travel,SKU-103, baku  ,Direct,5,0.05
+ORD-1076,2026-11-13,Silkway Travel,SKU-103, baku  ,Direct,5,0.05
+ORD-1077,2026-11-15,SILKWAY TRAVEL,SKU-101,Ganja,Retail,2,0.05
+ORD-1078,2026-11-16,Baku Legal Group,SKU-203,Baku,online,3,0.00
+ORD-1079,2026-11-18,Sumgait Plast,SKU-202,Baku,Direct,8,0.00
+ORD-1080,2026-11-18,  nizami studio ,SKU-302, baku  ,Online,10,0.00
+ORD-1081,2026-11-19,Sumgait Plast,SKU-202,Baku, ONLINE,2,0.05
+ORD-1082,2026-11-19,Caspian Media,SKU-102,Baku,Direct,5,0.10
+ORD-1083,2026-11-21,Nordic Clinic,SKU-403,  ,Direct,2,0.05
+ORD-1084,2026-11-22,AZLOGIX LLC,SKU-201, baku  ,online,8,0.10
+ORD-1085,2026-11-22,  nordic clinic ,SKU-303,Baku,Retail,3,0.00
+ORD-1086,2026-11-23,Silkway Travel,SKU-203,Baku,Online,1,0.10
+ORD-1087,2026-11-23,Delta Audit,SKU-302,Baku,Retail,3,0.10
+ORD-1088,2026-11-26,Ganja Textile,SKU-102, baku  ,Direct,1,0.00
+ORD-1089,2026-11-26,Khazar Consulting,SKU-303,Baku,Retail,5,0.00
+ORD-1090,2026-11-27,  nordic clinic ,SKU-302,Baku,online,2,0.00
+ORD-1091,2026-11-27,APEX ENGINEERING,SKU-101,Baku,Direct,2,0.05
+ORD-1092,2026-11-30,Araz Dental,SKU-101, baku  ,Direct,1,0.00
+ORD-1093,2026-12-02,Silkway Travel,SKU-202,Sumgait,Online,5,0.10
+ORD-1094,2026-12-02,Caspian Media,SKU-201,Baku,Retail,1,0.10
+ORD-1095,2026-12-02,  azlogix llc ,SKU-103,Baku,Online,2,0.15
+ORD-1096,2026-12-06,AzLogix LLC,SKU-201, baku  ,direct,2,0.00
+ORD-1097,2026-12-07,Verve Design,SKU-403,Sumgait,Online,3,0.00
+ORD-1098,2026-12-08,BAKU LEGAL GROUP,SKU-202,Baku,Direct,3,0.00
+ORD-1099,2026-12-11,Apex Engineering,SKU-303,Baku, RETAIL,3,0.00
+ORD-1100,2026-12-12,  delta audit ,SKU-103, baku  ,Direct,2,0.00
+ORD-1101,2026-12-13,Caspian Media,SKU-402,Baku,Direct,3,0.05
+ORD-1102,2026-12-16,Nordic Clinic,SKU-101,Ganja,retail,2,0.00
+ORD-1103,2026-12-17,Nordic Clinic,SKU-303,Sumgait,Online,3,0.05
+ORD-1104,2026-12-17,Khazar Consulting,SKU-201, sumgait  ,Online,10,0.10
+ORD-1105,2026-12-18,  sumgait plast ,SKU-102,Sumgait,Online,1,0.10
+ORD-1106,2026-12-20,Silkway Travel,SKU-201,Baku,Retail,10,0.10
+ORD-1107,2026-12-20,Baku Legal Group,SKU-101,Sumgait,Online,2,0.00
+ORD-1108,2026-12-21,Absheron Build,SKU-301, ganja  ,direct,8,0.00
+ORD-1109,2026-12-22,Nordic Clinic,SKU-303,,Retail,1,0.00
+ORD-1110,2026-12-23,  ganja textile ,SKU-301,Ganja,Retail,1,0.00
+ORD-1111,2026-12-23,Baku Legal Group,SKU-103,Baku,Retail,5,0.00
+ORD-1112,2026-12-23,SUMGAIT PLAST,SKU-302, baku  ,Online,3,0.05
+ORD-1113,2026-12-24,Port Tech Hub,SKU-403,Baku,Direct,3,0.05
+ORD-1114,2026-12-24,Nizami Studio,SKU-202,Baku,direct,8,0.00
+ORD-1115,2026-12-24,  khazar consulting ,SKU-403,Sumgait,Direct,2,0.00
+ORD-1116,2026-12-26,Ganja Textile,SKU-402, ganja  ,Online,3,0.10
+ORD-1117,2026-12-27,Ganja Textile,SKU-102,Baku, ONLINE,5,0.00
+ORD-1118,2026-12-28,Port Tech Hub,SKU-202,Ganja,Online,3,0.00
+ORD-1119,2026-12-28,APEX ENGINEERING,SKU-402,Sumgait,Direct,3,0.05
+ORD-1120,2026-12-28,  verve design ,SKU-102, baku  ,online,1,0.10
